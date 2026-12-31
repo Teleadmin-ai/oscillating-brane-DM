@@ -578,7 +578,7 @@ concrete, computable next step. NOT a result; the conceptual crystallization + t
 
 **The ask.** Romain wants **the demon-app on a quantum computer** (Aer + `--ibm`), **mass-free**, that
 **predicts** — "le but étant de parler au bulk." We located the artifact that already does the mass-free
-reading (`germe_decompression.py`, commit afb7fa1: a qubit register reads ⟨φ²⟩ of the germe state → the
+reading (`germe_decompression.py`, commit eb47e92: a qubit register reads ⟨φ²⟩ of the germe state → the
 DM 5:1 — Romain was right, "on l'a fait et je l'ai poussé"; I had wrongly conflated it with the
 gravitational-detection wall and walked it back — corrected).
 

@@ -1033,7 +1033,7 @@ wrong piece (deduction + Jensen calc), no sacred edit done -- Romain's call.
 ## B PARKED (June 2026) — "missing MOND plateau" / blade-B on hold pending size-matched MHONGOOSE/WALLABY
 Romain: "mets B en attente jusqu'aux données appariées MHONGOOSE/WALLABY". After the A reframe (sinc-extinction
 corrected; cards #29/#30 retracted as velocity-circularity artifacts; #31 trimmed; #22 mechanism corrected; PDF
-pushed 3984fdb), blade B's foundation is weakened: the SPARC band evidence is gone, satellites tolerate full MOND,
+pushed c3c0cfd), blade B's foundation is weakened: the SPARC band evidence is gone, satellites tolerate full MOND,
 so B is now a genuine open test (possibly null), not a sure card. PARKED. Resume trigger: size-matched data that
 break the T_kappa-size degeneracy via the lensing-vs-dynamics scissor on the SAME hosts at the SAME radius
 (size common-mode) — ultra-extended HI discs (MHONGOOSE/WALLABY) with resolved outer dynamics, ideally lensing
